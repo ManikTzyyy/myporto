@@ -1,7 +1,7 @@
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 
-function initSmoothScroll() {
+export function initSmoothScroll() {
   return new Lenis({
     duration: 1,
     smoothWheel: true,
@@ -10,5 +10,3 @@ function initSmoothScroll() {
     autoRaf: true,
   });
 }
-
-export { initSmoothScroll };
