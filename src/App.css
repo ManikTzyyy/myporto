@@ -74,3 +74,10 @@
     transform: translateY(0);
   }
 }
+
+/* *{border: yellow 1px solid;} */
+
+::selection {
+  background-color: #FFA500; 
+  color: #ffffff;          
+}

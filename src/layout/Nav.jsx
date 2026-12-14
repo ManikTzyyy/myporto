@@ -10,7 +10,7 @@ export default function Nav() {
         <Switcher />
         <button
           id="toggle-menu"
-          className=" border border-stone-500 w-14 h-14 flex items-center justify-center rounded-full hover:cursor-pointer hover:rotate-180 transition-all">
+          className=" border backdrop-blur-xs border-stone-500 w-14 h-14 flex items-center justify-center rounded-full hover:cursor-pointer hover:rotate-180 transition-all">
           <IconMenu />
         </button>
       </div>
@@ -38,6 +38,11 @@ export default function Nav() {
               href="#porto"
               className="menu-link hover:text-white fadeup-menulink transition-all ease-in-out duration-300 text-stone-800 dark:text-stone-500">
               Portfolio
+            </a>
+            <a
+              href="#cert"
+              className="menu-link hover:text-white fadeup-menulink transition-all ease-in-out duration-300 text-stone-800 dark:text-stone-500">
+              Certificate
             </a>
             <a
               href="#contact"
